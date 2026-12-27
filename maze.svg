@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="352" viewBox="0 0 1120 352" role="img">
+<title>Khalil Riad | Computer Engineering Student | ENSA Khouribga and 1337</title>
+<defs>
+  <linearGradient id="ink" x2="1" y2=".45"><stop stop-color="#0b111e"/><stop offset=".6" stop-color="#141631"/><stop offset="1" stop-color="#191437"/></linearGradient>
+  <linearGradient id="floor" x2="1" y2="1"><stop stop-color="#30295e"/><stop offset=".65" stop-color="#1e1c44"/><stop offset="1" stop-color="#141731"/></linearGradient>
+  <linearGradient id="walls" x1="0" y1="1" x2=".8" y2="0"><stop stop-color="#82bcff"/><stop offset=".48" stop-color="#a692ff"/><stop offset="1" stop-color="#e2bcff"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#623efa" stop-opacity=".48"/><stop offset="1" stop-color="#655aff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fade"><stop stop-color="black"/><stop offset=".63" stop-color="white"/></linearGradient>
+  <pattern id="grid" width="48" height="28" patternUnits="userSpaceOnUse"><path d="M0 0L48 28M0 28L48 0" stroke="#9593e3" stroke-width=".7" opacity=".26"/></pattern>
+  <mask id="screen"><rect width="1120" height="352" fill="url(#fade)"/></mask>
+  <clipPath id="edge"><rect width="1120" height="352" rx="24"/></clipPath>
+  <path id="maze" transform="matrix(24 14 -24 14 850 54)" d="M0 9h1M0 7v1M0 7h1M1 7h1M2 7h1M2 9h1M1 8v1M1 8h1M1 9h1M3 9h1M3 7v1M3 7h1M4 7h1M5 6h1M4 6h1M3 6h1M2 6v1M2 5h1M1 5h1M0 5v1M0 4v1M0 3v1M0 3h1M1 3h1M2 2v1M2 2h1M3 2h1M4 2h1M4 3v1M5 2v1M5 2h1M6 2h1M7 2h1M9 2v1M8 3v1M9 3v1M9 4v1M7 4v1M7 3h1M6 3v1M6 3h1M5 4v1M5 4h1M6 5h1M7 5h1M8 5h1M9 5v1M8 6v1M9 6v1M8 7v1M9 7v1M9 8v1M8 9h1M7 8h1M7 9h1M6 9h1M6 7v1M6 6v1M6 6h1M7 6h1M7 7v1M5 8h1M5 9h1M4 8v1M4 8h1M4 9h1M4 5h1M3 5v1M2 4h1M1 4v1M1 4h1M3 3v1M3 3h1M4 4h1M8 1h1M9 1v1M7 1v1M7 0h1M8 0h1M6 0h1M5 0h1M4 0h1M3 0h1M2 0v1M2 0h1M1 1h1M0 1v1M0 0v1M0 0h1M1 0h1M0 2v1M1 2h1M3 1h1M4 1h1M5 1h1M6 1h1M0 6v1M1 6h1" stroke-width=".21" stroke-linecap="square" fill="none"/>
+  <path id="path" d="M658,180 682,166 706,180 730,194 706,208 730,222 754,208 778,222 802,236 826,222 802,208 778,194 754,180 778,166 754,152 730,138 754,124 778,110 802,124 826,138 850,124 874,138 898,152 874,166 898,180 922,166 946,180 970,194 994,208 1018,194 994,180 1018,166 1042,180" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+  <filter id="bloom" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<style>
+.solve { animation: solve 8s ease-in-out infinite; stroke-dasharray: 100 101; }
+.gem { animation: float 3s ease-in-out infinite; }
+.signal { animation: pulse 3s ease-in-out infinite; }
+@keyframes solve { 0%,7% {stroke-dashoffset:100} 73%,94% {stroke-dashoffset:0;opacity:1} 100% {stroke-dashoffset:0;opacity:0} }
+@keyframes float { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-7px)} }
+@keyframes pulse { 0%,100% {opacity:.3} 50% {opacity:1} }
+@media (prefers-reduced-motion:reduce) {.solve,.gem,.signal {animation:none}}
+</style>
+<g clip-path="url(#edge)">
+<rect width="1120" height="352" fill="url(#ink)"/>
+<ellipse cx="850" cy="180" rx="365" ry="266" fill="url(#aura)"/>
+<rect width="1120" height="352" mask="url(#screen)" fill="url(#grid)"/>
+<path d="M569 102h10m-5 -5v10" stroke="#b4adf8" stroke-width="1.5" opacity=".62"/>
+<path d="M616 257h10m-5 -5v10" stroke="#b4adf8" stroke-width="1.5" opacity=".62"/>
+<path d="M694 53h10m-5 -5v10" stroke="#b4adf8" stroke-width="1.5" opacity=".62"/>
+<path d="M1008 65h10m-5 -5v10" stroke="#b4adf8" stroke-width="1.5" opacity=".62"/>
+<path d="M1070 240h10m-5 -5v10" stroke="#b4adf8" stroke-width="1.5" opacity=".62"/>
+<path d="M956 298h10m-5 -5v10" stroke="#b4adf8" stroke-width="1.5" opacity=".62"/>
+<path d="M738 314h10m-5 -5v10" stroke="#b4adf8" stroke-width="1.5" opacity=".62"/>
+<path d="M850 71l222 129v9L850 338 628 209v-9Z" fill="#14112d" stroke="#6056ac"/>
+<path d="M628 185v15l222 129v-15Z" fill="#5649ab"/><path d="M1072 185v15L850 329v-15Z" fill="#332976"/>
+<path d="M850 56l222 129L850 314 628 185Z" fill="url(#floor)" stroke="#746ad2" stroke-width="2"/>
+<path d="M628 201l222 129 222-129" stroke="#9686ff" stroke-width="1.6" fill="none"/>
+<use xlink:href="#maze" y="3" stroke="#463c92"/>
+<use xlink:href="#maze" y="2" stroke="#463c92"/>
+<use xlink:href="#maze" y="1" stroke="#463c92"/>
+<use xlink:href="#maze" y="0" stroke="#463c92"/>
+<use xlink:href="#maze" y="-1" stroke="#463c92"/>
+<use xlink:href="#maze" y="-2" stroke="#463c92"/>
+<use xlink:href="#maze" y="-3" stroke="#463c92"/>
+<use xlink:href="#maze" y="-4" stroke="#463c92"/>
+<use xlink:href="#maze" y="-5" stroke="#6e61c7"/>
+<use xlink:href="#maze" y="-6" stroke="#6e61c7"/>
+<use xlink:href="#maze" y="-7" stroke="url(#walls)"/>
+<use xlink:href="#path" stroke="#39d9cb" opacity=".34" stroke-width="4"/>
+<g class="solve" stroke="#62f6d1"><use xlink:href="#path" filter="url(#bloom)" stroke-width="10"/><use xlink:href="#path" stroke-width="5"/></g>
+<ellipse cx="658.0" cy="180.0" rx="13" ry="7" fill="#4afad1" filter="url(#bloom)"/>
+<ellipse cx="658.0" cy="180.0" rx="9" ry="5.5" fill="#c6ffef" stroke="#39ffd2" stroke-width="3"/>
+<g transform="translate(1042.0 180.0)">
+<ellipse rx="15" ry="9" stroke="#ffbf5c" stroke-width="2" fill="none" class="signal"/>
+<ellipse rx="8" ry="4" fill="#ffcb76"/>
+<g class="gem"><ellipse cy="-22" rx="15" ry="15" fill="#ffb953" opacity=".44" filter="url(#bloom)"/>
+<path d="M0 -43l13 16L0 -11l-13 -16Z" fill="#fff2c5"/><path d="M0 -43l13 16H0Z" fill="#ffe490"/><path d="M-13 -27H0v16Z" fill="#ffbf5c"/><path d="M13 -27H0v16Z" fill="#ff8649"/></g></g>
+<path d="M65 66l11 10-11 10m18-1h15" fill="none" stroke="#62f6d1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="115" y="83" font-family="Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="600" fill="#62f6d1" letter-spacing="0.8">@Khalil-os</text>
+<text x="59" y="187" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="700" fill="#f5f6ff" letter-spacing="-5">Khalil Riad</text>
+<text x="64" y="240" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="500" fill="#d1d4ef" letter-spacing="-0.6">Computer Engineering Student</text>
+<text x="66" y="296" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#b6a6ff" letter-spacing="2">ENSA KHOURIBGA</text>
+<circle cx="282" cy="289" r="3.6" fill="#7872ae"/>
+<text x="302" y="296" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#b6a6ff" letter-spacing="1.3">1337  /  42 NETWORK</text>
+</g>
+</svg>
