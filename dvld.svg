@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="216" viewBox="0 0 480 216" role="img">
+<title>DVLD | C#  /  WinForms  /  SQL Server</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141b30"/><stop offset="1" stop-color="#0e1221"/></linearGradient>
+<radialGradient id="tint" cx=".06" cy="0" r=".9"><stop stop-color="#87c9ff" stop-opacity=".09"/><stop offset="1" stop-color="#87c9ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="472" height="208" x="4" y="4" fill="url(#bg)" rx="19"/>
+<rect width="471" height="207" x="4.5" y="4.5" fill="url(#tint)" stroke="#38405c" rx="19"/>
+<rect x="30" y="28" width="48" height="48" rx="13" fill="#87c9ff" fill-opacity=".10"/>
+<g stroke="#87c9ff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(39 37)"><rect x="1" y="5" width="28" height="21" rx="3"/><circle cx="10" cy="13" r="3"/><path d="M5 21q5-6 10 0m4-9h5m-5 5h5"/></g><path d="M430 57l15-15m-14 0h14v14"/></g>
+<text x="94" y="62" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#f5f6ff" letter-spacing="-1">DVLD</text>
+<text x="31" y="113" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#d1d7e8" letter-spacing="-0.2">A desktop app for tracking driving tests,</text>
+<text x="31" y="140" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#d1d7e8" letter-spacing="-0.2">issuing licenses and handling renewals.</text>
+<text x="31" y="183" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="600" fill="#87c9ff" letter-spacing="0.05">C#  /  WinForms  /  SQL Server</text>
+</svg>
